@@ -29,7 +29,7 @@ Desarrollador de aplicaciones &nbsp;·&nbsp; macOS &nbsp;·&nbsp; Web &nbsp;·&n
 ## Proyectos
 
 <p align="center">
-  <img src="./assets/finder-projects.es.svg" alt="Ventana del Finder «Proyectos»: CleanBRUH (Swift, macOS): bloquea teclado, ratón y trackpad para limpiar el Mac sin pulsar nada [Disponible]; Cafelero (Swift, macOS): mantiene la pantalla del Mac encendida el tiempo que elijas [Disponible]; ConvertBRUH (Swift, macOS): convierte archivos directamente desde el Finder [Disponible]; UnRecent (Swift, macOS): quita archivos de Recientes de macOS sin borrarlos [Próximamente]; Djoko_vox (C++): plugin de audio, channel strip para grabación, en pruebas con usuarios [Próximamente]; djokobeatz.com (Next.js, Stripe, R2): mi web con tienda, con Stripe, R2 y descargas firmadas; pagos en pausa [Privado]" />
+  <img src="./assets/finder-projects.es.svg" alt="Ventana del Finder «Proyectos»: CleanBRUH (Swift, macOS): bloquea teclado, ratón y trackpad para limpiar el Mac sin pulsar nada [Disponible]; Cafelero (Swift, macOS): mantiene la pantalla del Mac encendida el tiempo que elijas [Disponible]; ConvertBRUH (Swift, macOS): convierte archivos directamente desde el Finder [Disponible]; UnRecent (Swift, macOS): quita archivos de Recientes de macOS sin borrarlos [Próximamente]; Djoko_vox (C++): plugin de audio, channel strip para grabación, en pruebas con usuarios [Próximamente]; GhostVerb (C++): plugin de audio, reverse reverb en un clic al tempo del DAW [Próximamente]; djokobeatz.com (Next.js, Stripe, R2): mi web con tienda, con Stripe, R2 y descargas firmadas; pagos en pausa [Privado]" />
 </p>
 
 <p align="center">
