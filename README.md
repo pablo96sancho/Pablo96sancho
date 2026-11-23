@@ -29,7 +29,7 @@ Desarrollador de aplicaciones &nbsp;·&nbsp; macOS &nbsp;·&nbsp; Web &nbsp;·&n
 ## Proyectos
 
 <p align="center">
-  <img src="./assets/finder-projects.es.svg" alt="Ventana del Finder «Proyectos»: CleanBRUH (Swift, macOS): bloquea teclado, ratón y trackpad para limpiar el Mac sin pulsar nada [Disponible]; Cafelero (Swift, macOS): mantiene la pantalla del Mac encendida el tiempo que elijas [Disponible]; ConvertBRUH (Swift, macOS): convierte archivos directamente desde el Finder [Disponible]; UnRecent (Swift, macOS): quita archivos de Recientes de macOS sin borrarlos [Próximamente]; Djoko_vox (C++): plugin de audio, channel strip para grabación, en pruebas con usuarios [Próximamente]; GhostVerb (C++): plugin de audio, reverse reverb en un clic al tempo del DAW [Próximamente]; djokobeatz.com (Next.js, Stripe, R2): mi web con tienda, con Stripe, R2 y descargas firmadas; pagos en pausa [Privado]" />
+  <img src="./assets/finder-projects.es.svg" alt="Ventana del Finder «Proyectos»: CleanBRUH (Swift, macOS): bloquea teclado, ratón y trackpad para limpiar el Mac sin pulsar nada [Disponible]; Cafelero (Swift, macOS): mantiene la pantalla del Mac encendida el tiempo que elijas [Disponible]; ConvertBRUH (Swift, macOS): convierte archivos directamente desde el Finder [Próximamente]; UnRecent (Swift, macOS): quita archivos de Recientes de macOS sin borrarlos [Próximamente]; Djoko_vox (C++): plugin de audio para grabar voces, gratis en djokobeatz.com [Disponible]; GhostVerb (C++): plugin de audio, reverse reverb en un clic al tempo del DAW [Próximamente]; BRUTO (C++): plugin de audio, saturador para bajos y 808 [Próximamente]; DELIRIUM (C++): plugin de audio, pedalera multiefecto para melodías [Próximamente]; Switchblade (C++): plugin de audio, sampler y chopper para Ableton Live [Próximamente]; GRAINDOOR (C++): plugin de audio, efecto granular de texturas [Próximamente]; djokobeatz.com (Next.js, Stripe, R2): mi web con tienda, con Stripe, R2 y descargas firmadas; pagos en pausa [Privado]" />
 </p>
 
 <p align="center">
@@ -38,7 +38,7 @@ Desarrollador de aplicaciones &nbsp;·&nbsp; macOS &nbsp;·&nbsp; Web &nbsp;·&n
 &nbsp;
 [![Cafelero](https://img.shields.io/badge/Cafelero-000000?style=flat-square&logo=github&logoColor=white)](https://github.com/pablo96sancho/Cafelero)
 &nbsp;
-[![ConvertBRUH](https://img.shields.io/badge/ConvertBRUH-000000?style=flat-square&logo=github&logoColor=white)](https://github.com/pablo96sancho/ConvertBRUH)
+[![Djoko_vox](https://img.shields.io/badge/Djoko__vox-000000?style=flat-square&logo=googlechrome&logoColor=white)](https://www.djokobeatz.com/plugins/djoko-vox)
 &nbsp;
 [![djokobeatz.com](https://img.shields.io/badge/djokobeatz.com-000000?style=flat-square&logo=googlechrome&logoColor=white)](https://djokobeatz.com)
 
