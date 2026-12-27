@@ -17,41 +17,21 @@ Desarrollador de aplicaciones &nbsp;·&nbsp; macOS &nbsp;·&nbsp; Web &nbsp;·&n
 </div>
 
 <p align="center">
-  <img src="./assets/terminal-whoami.es.svg" alt="pablo@MacBookPro ~ % whoami — Pablo Sancho, Valencia. Estudiando DAM. Ahora en clase: Java, HTML, CSS y SQL. Abierto a proyectos y colaboraciones." />
-</p>
-
-## Sobre mí
-
-<p align="center">
-  <img src="./assets/finder-about.es.svg" alt="Ventana del Finder «Sobre mí»: Estudios DAM (Desarrollo de Aplicaciones Multiplataforma, en curso); Apps macOS (herramientas en Swift para problemas que tenía yo); djokobeatz.com (mi web con tienda, hecha de cero); Música (productor: clientes, plazos y producto desde hace años); Ciberseguridad (bootcamp de The Bridge: seguridad desde el primer día)" />
-</p>
-
-## Proyectos
-
-<p align="center">
-  <img src="./assets/finder-projects.es.svg" alt="Ventana del Finder «Proyectos»: CleanBRUH (Swift, macOS): bloquea teclado, ratón y trackpad para limpiar el Mac sin pulsar nada [Disponible]; Cafelero (Swift, macOS): mantiene la pantalla del Mac encendida el tiempo que elijas [Disponible]; ConvertBRUH (Swift, macOS): convierte archivos directamente desde el Finder [Próximamente]; UnRecent (Swift, macOS): quita archivos de Recientes de macOS sin borrarlos [Próximamente]; Djoko_vox (C++): plugin de audio para grabar voces, gratis en djokobeatz.com [Disponible]; GhostVerb (C++): plugin de audio, reverse reverb en un clic al tempo del DAW [Próximamente]; BRUTO (C++): plugin de audio, saturador para bajos y 808 [Próximamente]; DELIRIUM (C++): plugin de audio, pedalera multiefecto para melodías [Próximamente]; Switchblade (C++): plugin de audio, sampler y chopper para Ableton Live [Próximamente]; GRAINDOOR (C++): plugin de audio, efecto granular de texturas [Próximamente]; NETO (Swift, iOS): app de iPhone para llevar tus cuentas sin Excel [En desarrollo]; BACKER (C++): plugin de audio, dobles, armonías y adlibs [En desarrollo]; djokobeatz.com (Next.js, Stripe, R2): mi web con tienda, con Stripe, R2 y descargas firmadas; pagos en pausa [Privado]" />
+  <img src="./assets/terminal-whoami.es.svg" alt="pablo@MacBookPro ~ % whoami — Pablo Sancho, Valencia. Hago apps para macOS e iOS en Swift y plugins de audio en C++. Estudiando DAM · Bootcamp de ciberseguridad en The Bridge. Productor musical desde 2018. Abierto a proyectos y colaboraciones." />
 </p>
 
 <p align="center">
-
-[![CleanBRUH](https://img.shields.io/badge/CleanBRUH-000000?style=flat-square&logo=github&logoColor=white)](https://github.com/pablo96sancho/CleanBRUH)
-&nbsp;
-[![Cafelero](https://img.shields.io/badge/Cafelero-000000?style=flat-square&logo=github&logoColor=white)](https://github.com/pablo96sancho/Cafelero)
-&nbsp;
-[![Djoko_vox](https://img.shields.io/badge/Djoko__vox-000000?style=flat-square&logo=googlechrome&logoColor=white)](https://www.djokobeatz.com/plugins/djoko-vox)
-&nbsp;
-[![djokobeatz.com](https://img.shields.io/badge/djokobeatz.com-000000?style=flat-square&logo=googlechrome&logoColor=white)](https://djokobeatz.com)
-
+  <img src="./assets/finder-projects.es.svg" alt="Ventana del Finder «Proyectos». Disponibles: CleanBRUH, bloquea teclado, ratón y trackpad para limpiar el Mac; Cafelero, mantiene la pantalla del Mac encendida; Djoko_vox, plugin de audio para grabar voces; GhostVerb, plugin de audio de reverse reverb y vocal stutter en un clic. Privado: djokobeatz.com, mi web con tienda (pagos en pausa). En camino: Velo, NETO, BACKER, ConvertBRUH, UnRecent, BRUTO y 3 más" />
 </p>
 
-## Stack
-
 <p align="center">
-  <img src="./assets/finder-stack.es.svg" alt="Ventana del Finder «Stack». Lenguajes: Swift, C++, Java, TypeScript, JavaScript, HTML, CSS. Frameworks y servicios: SwiftUI, Next.js, Stripe, Cloudflare R2, Vercel. Herramientas: Xcode, VS Code, Git. Aprendiendo: SQL" />
+  <a href="https://github.com/pablo96sancho/CleanBRUH"><img src="https://img.shields.io/badge/CleanBRUH-000000?style=flat-square&logo=github&logoColor=white" alt="CleanBRUH" /></a>
+  <a href="https://github.com/pablo96sancho/Cafelero"><img src="https://img.shields.io/badge/Cafelero-000000?style=flat-square&logo=github&logoColor=white" alt="Cafelero" /></a>
+  <a href="https://www.djokobeatz.com/plugins/djoko-vox"><img src="https://img.shields.io/badge/Djoko__vox-000000?style=flat-square&logo=googlechrome&logoColor=white" alt="Djoko_vox" /></a>
+  <a href="https://www.djokobeatz.com/plugins/ghostverb"><img src="https://img.shields.io/badge/GhostVerb-000000?style=flat-square&logo=googlechrome&logoColor=white" alt="GhostVerb" /></a>
+  <a href="https://pablosanchodev.vercel.app"><img src="https://img.shields.io/badge/Ver_todos_los_proyectos-0A84FF?style=flat-square&logo=apple&logoColor=white" alt="Ver todos los proyectos" /></a>
 </p>
 
-## Contacto
-
 <p align="center">
-  <img src="./assets/terminal-contact.svg" alt="pablo@MacBookPro ~ % contact --help — email: pablo96sancho@gmail.com · linkedin: linkedin.com/in/pablo-sancho-alegre" />
+  <img src="./assets/finder-stack.es.svg" alt="Ventana del Finder «Stack». Lenguajes: Swift, C++, Java, TypeScript, JavaScript, HTML y CSS. Frameworks y servicios: SwiftUI, Next.js, Stripe, Cloudflare R2 y Vercel. Aprendiendo: SQL" />
 </p>
