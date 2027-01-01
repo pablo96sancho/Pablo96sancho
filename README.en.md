@@ -21,7 +21,7 @@ App developer &nbsp;·&nbsp; macOS &nbsp;·&nbsp; Web &nbsp;·&nbsp; Multiplatfo
 </p>
 
 <p align="center">
-  <img src="./assets/finder-projects.en.svg" alt="Finder window “Projects”. Available: CleanBRUH, locks keyboard, mouse and trackpad so you can clean your Mac; Cafelero, keeps your Mac's screen on; Djoko_vox, audio plugin for recording vocals; GhostVerb, one-click reverse reverb and vocal stutter audio plugin. Private: djokobeatz.com, my site with a store (payments paused). On the way: Velo, NETO, BACKER, ConvertBRUH, UnRecent, BRUTO and 3 more" />
+  <img src="./assets/finder-projects.en.svg" alt="Finder window “Projects”. Available: CleanBRUH, locks keyboard, mouse and trackpad so you can clean your Mac; Cafelero, keeps your Mac's screen on; Djoko_vox, audio plugin for recording vocals; GhostVerb, one-click reverse reverb and vocal stutter audio plugin. Private: djokobeatz.com, my site with a store (payments paused). On the way: Velo, NETO, BACKER, FATCAP, ConvertBRUH and UnRecent" />
 </p>
 
 <p align="center">

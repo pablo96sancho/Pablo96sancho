@@ -21,7 +21,7 @@ Desarrollador de aplicaciones &nbsp;·&nbsp; macOS &nbsp;·&nbsp; Web &nbsp;·&n
 </p>
 
 <p align="center">
-  <img src="./assets/finder-projects.es.svg" alt="Ventana del Finder «Proyectos». Disponibles: CleanBRUH, bloquea teclado, ratón y trackpad para limpiar el Mac; Cafelero, mantiene la pantalla del Mac encendida; Djoko_vox, plugin de audio para grabar voces; GhostVerb, plugin de audio de reverse reverb y vocal stutter en un clic. Privado: djokobeatz.com, mi web con tienda (pagos en pausa). En camino: Velo, NETO, BACKER, ConvertBRUH, UnRecent, BRUTO y 3 más" />
+  <img src="./assets/finder-projects.es.svg" alt="Ventana del Finder «Proyectos». Disponibles: CleanBRUH, bloquea teclado, ratón y trackpad para limpiar el Mac; Cafelero, mantiene la pantalla del Mac encendida; Djoko_vox, plugin de audio para grabar voces; GhostVerb, plugin de audio de reverse reverb y vocal stutter en un clic. Privado: djokobeatz.com, mi web con tienda (pagos en pausa). En camino: Velo, NETO, BACKER, FATCAP, ConvertBRUH y UnRecent" />
 </p>
 
 <p align="center">
